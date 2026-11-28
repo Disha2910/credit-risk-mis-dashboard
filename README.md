@@ -1,3 +1,6 @@
+
+<img width="1747" height="1022" alt="Dashboard" src="https://github.com/user-attachments/assets/cfa891b4-d422-4d8e-b85c-c43dfc27a6c3" />
+
 # Credit Risk & Applicant Profile MIS Dashboard
 
 Excel dashboard built on credit bureau data for 51,336 loan applicants.
